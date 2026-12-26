@@ -1,4 +1,6 @@
 DT144 – Chuyển giao rủi ro mạng
+ẢNH: result/figures/
+      result/figures/eda
 
 Dự án dùng mô phỏng Monte Carlo để so sánh chi phí và rủi ro còn lại khi doanh nghiệp tự chịu tổn thất, đầu tư vào biện pháp bảo mật hoặc mua bảo hiểm mạng.
 

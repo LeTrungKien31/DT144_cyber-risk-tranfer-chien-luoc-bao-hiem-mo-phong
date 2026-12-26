@@ -1,0 +1,24 @@
+[
+  {
+    "command": [
+      "scripts/build_presentation.py",
+      "--run",
+      "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T213600Z_f51d4247",
+      "--out",
+      "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T213600Z_f51d4247\\presentation"
+    ],
+    "exit_code": 0,
+    "output": "{\"output\": \"D:\\\\DA_ATBMHTTT\\\\Cyber_Risk_Transfer\\\\cyber_risk_transfer\\\\results\\\\runs\\\\20261207T213600Z_f51d4247\\\\presentation\", \"slides\": 21, \"run\": \"20261207T213600Z_f51d4247\", \"speaker_seconds\": 755, \"source_hashes_verified\": 9}\n"
+  },
+  {
+    "command": [
+      "scripts/package_submission.py",
+      "--run",
+      "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T213600Z_f51d4247",
+      "--out",
+      "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\releases\\DT144_20261207T213600Z_f51d4247.zip"
+    ],
+    "exit_code": 0,
+    "output": "{\n  \"package\": \"D:\\\\DA_ATBMHTTT\\\\Cyber_Risk_Transfer\\\\cyber_risk_transfer\\\\releases\\\\DT144_20261207T213600Z_f51d4247.zip\",\n  \"bytes\": 23929520,\n  \"verified_files\": 215,\n  \"run_id\": \"20261207T213600Z_f51d4247\",\n  \"cells\": 72,\n  \"seeds\": [\n    42,\n    123,\n    2026\n  ],\n  \"sample_rows\": 1440000,\n  \"slides\": 21,\n  \"pipeline_seconds\": 103.78895309998188,\n  \"source_data_included\": false,\n  \"limitations\": [\n    \"Snapshot download date/version/license unverified; source CSV excluded.\",\n    \"USD proxy includes derived/synthetic signatures, not independent claims.\",\n    \"Word/PowerPoint native pagination/rendering and author details need human review.\"\n  ]\n}\n"
+  }
+]

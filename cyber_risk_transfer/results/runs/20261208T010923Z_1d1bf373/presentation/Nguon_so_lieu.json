@@ -1,0 +1,477 @@
+{
+  "run_id": "20261208T010923Z_1d1bf373",
+  "run_path": "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261208T010923Z_1d1bf373",
+  "slides": 29,
+  "format_reference": "BaoCao-09.8.2025.pptx; section structure only; no school branding",
+  "project_title": "Cyber risk transfer và chiến lược bảo hiểm mô phỏng",
+  "text_font": "Times New Roman",
+  "logo_used": false,
+  "section_headings": [
+    "BÁO CÁO ĐỒ ÁN DT144",
+    "1. GIỚI THIỆU",
+    "1. GIỚI THIỆU",
+    "1. GIỚI THIỆU",
+    "2. MỤC TIÊU NGHIÊN CỨU",
+    "3. DỮ LIỆU VÀ PHƯƠNG PHÁP",
+    "3. DỮ LIỆU VÀ PHƯƠNG PHÁP",
+    "3. DỮ LIỆU VÀ PHƯƠNG PHÁP",
+    "3. DỮ LIỆU VÀ PHƯƠNG PHÁP",
+    "3. DỮ LIỆU VÀ PHƯƠNG PHÁP",
+    "3. DỮ LIỆU VÀ PHƯƠNG PHÁP",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "4. KẾT QUẢ THỰC NGHIỆM",
+    "5. THẢO LUẬN",
+    "6. GIỚI HẠN CỦA NGHIÊN CỨU",
+    "7. KẾT LUẬN",
+    "TÀI LIỆU THAM KHẢO",
+    "TRÂN TRỌNG CẢM ƠN",
+    "PHỤ LỤC A / SỐ LIỆU GỐC ĐÃ LÀM TRÒN",
+    "PHỤ LỤC B / THIẾT KẾ CHI TIẾT",
+    "PHỤ LỤC C / SO SÁNH GHÉP CẶP",
+    "PHỤ LỤC D / KIỂM TRA HỘI TỤ",
+    "PHỤ LỤC E / TÁI LẬP"
+  ],
+  "sources_sha256": {
+    "figures/expected_cost_ci95.png": "31a2579ec8804ed8f57fc4004c843de38be50f1d78e3ca19c99c01bb52b17e75",
+    "figures/gamma_high_cost_risk.png": "12883c6c3e3b3aaec28b554d470c2ac7db85408c8b86146767f658dd9396d615",
+    "figures/sensitivity_parameters.png": "485d1c9b8f0d6de49fd4a471aed72c38165dce494e407398081131479e2b6931",
+    "figures/ablation.png": "80ef4e56437e0dd0dcaa76740c2b69d99e046739d34a3d06c62c8c40fb984388",
+    "figures/convergence.png": "3c388e456011bac2d01fdf193b37f4c4f4d35118b652660f399d59cae39c9def",
+    "raw_results/metadata.json": "039a0f6a531a057031fd97b0912cde1264f3c26319950a77a093d465bddb4b15",
+    "raw_results/seed_aggregation_ci95.csv": "2cda8e83f60975ff3633a62d91d22cfeb1e941e39300b354dfea0eb98327f44e",
+    "raw_results/sensitivity_runs.csv": "429dbe38bc76ff570c68fd6cdbf94886d2e299690036f5f64b9a975fb6c00225",
+    "raw_results/ablation_runs.csv": "e7deac2d32d43004aa9f5f76f7878cc3913e74b622772c2e0e153f118b2a7d25",
+    "raw_results/optimization_best.csv": "78af4e66a6a3384d6ffc393174da85989a3b65bb554a163b27f81e71ebe6622e",
+    "raw_results/paired_comparisons_ci95.csv": "f0fe63e186a56ddc1b3389cb32761e8624aa54ea8eb05108ef6fb1e12c92c4b8",
+    "raw_results/convergence_summary.csv": "e3a261214c9e89afdadb4f5a4d4f63281281fc02680bd6882803431363a229b6",
+    "pipeline_log.json": "0edad4153758aaae8a2374b31d63ee9b4590a4b65210ec20fc36237159d80e1c",
+    "report/data_manifest.json": "b3c6f918fad00e8c56769f65da866d5926f5f88173873456da54bbdf3aa52347"
+  },
+  "embedded_figures": [
+    {
+      "slide": 12,
+      "source": "figures/expected_cost_ci95.png",
+      "sha256": "31a2579ec8804ed8f57fc4004c843de38be50f1d78e3ca19c99c01bb52b17e75",
+      "media": "ppt/media/dt144_figure_12_1.png",
+      "description": "Chi phí kỳ vọng của bốn chiến lược trong ba kịch bản, Lognormal cơ sở",
+      "bounds": [
+        162,
+        224,
+        1276,
+        468
+      ]
+    },
+    {
+      "slide": 13,
+      "source": "figures/gamma_high_cost_risk.png",
+      "sha256": "12883c6c3e3b3aaec28b554d470c2ac7db85408c8b86146767f658dd9396d615",
+      "media": "ppt/media/dt144_figure_13_1.png",
+      "description": "Chi phí kỳ vọng và CVaR95 của bốn chiến lược, Gamma ở kịch bản rủi ro cao",
+      "bounds": [
+        162,
+        224,
+        1276,
+        468
+      ]
+    },
+    {
+      "slide": 16,
+      "source": "figures/sensitivity_parameters.png",
+      "sha256": "485d1c9b8f0d6de49fd4a471aed72c38165dce494e407398081131479e2b6931",
+      "media": "ppt/media/dt144_figure_16_1.png",
+      "description": "Phân tích độ nhạy từng tham số tại rủi ro cao, Lognormal và Control + Insurance",
+      "bounds": [
+        162,
+        224,
+        1276,
+        468
+      ]
+    },
+    {
+      "slide": 17,
+      "source": "figures/ablation.png",
+      "sha256": "80ef4e56437e0dd0dcaa76740c2b69d99e046739d34a3d06c62c8c40fb984388",
+      "media": "ppt/media/dt144_figure_17_1.png",
+      "description": "CVaR95 của mô hình đầy đủ và các biến thể loại bỏ thành phần trong ba kịch bản",
+      "bounds": [
+        162,
+        224,
+        1276,
+        468
+      ]
+    },
+    {
+      "slide": 28,
+      "source": "figures/convergence.png",
+      "sha256": "3c388e456011bac2d01fdf193b37f4c4f4d35118b652660f399d59cae39c9def",
+      "media": "ppt/media/dt144_figure_28_1.png",
+      "description": "CVaR95 và CI95 theo số năm mô phỏng của Control + Insurance, Gamma và Lognormal, rủi ro cao",
+      "bounds": [
+        162,
+        224,
+        1276,
+        468
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "name": "records",
+      "value": 149043,
+      "source": "report/data_manifest.json"
+    },
+    {
+      "name": "main_cells",
+      "value": 72,
+      "source": "experiment_results.csv"
+    },
+    {
+      "name": "simulated_years",
+      "value": 1440000,
+      "source": "experiment_results.csv + metadata.json"
+    },
+    {
+      "name": "gamma_high_cvar_reduction_combined",
+      "value": 0.7849749166521658,
+      "source": "seed_aggregation_ci95.csv"
+    },
+    {
+      "name": "lognormal_to_observed_mean",
+      "value": 19.558739469761782,
+      "source": "candidate_fits + data_manifest.json"
+    },
+    {
+      "name": "ablation_without_severity_cvar_increase",
+      "value": 0.6900114807900708,
+      "source": "ablation_runs.csv"
+    },
+    {
+      "name": "passed_tests",
+      "value": 98,
+      "source": "pipeline_log.json → pytest output"
+    },
+    {
+      "name": "pipeline_seconds",
+      "value": 103.25990289996844,
+      "source": "pipeline_log.json"
+    },
+    {
+      "name": "main_seconds",
+      "value": 18.634880899917334,
+      "source": "metadata.json"
+    }
+  ],
+  "notes": [
+    {
+      "slide": 1,
+      "title": "Trang mở đầu",
+      "seconds": 25,
+      "speech": "Tên đề tài là Cyber risk transfer và chiến lược bảo hiểm mô phỏng. Đồ án vận dụng khung phân tích của bài báo A history of cyber risk transfer và bổ sung mô hình Monte Carlo để đánh giá bốn chiến lược quản trị rủi ro trong ba kịch bản.",
+      "point": "Giới thiệu đúng tên đề tài, phạm vi và tài liệu nền.",
+      "source": "144.docx; metadata.json → config",
+      "warning": ""
+    },
+    {
+      "slide": 2,
+      "title": "Cơ sở lý thuyết về quản trị và chuyển giao rủi ro mạng",
+      "seconds": 40,
+      "speech": "Quản trị rủi ro mạng gồm ba cơ chế chính. Tự giữ rủi ro là tổ chức tự chịu tổn thất. Biện pháp bảo vệ làm giảm tần suất hoặc mức thiệt hại. Bảo hiểm mạng chuyển một phần hậu quả tài chính theo điều khoản hợp đồng. Ba cơ chế có thể kết hợp, nhưng chuyển giao không đồng nghĩa loại bỏ hoàn toàn rủi ro.",
+      "point": "Trình bày định nghĩa trước khi giới thiệu thực nghiệm.",
+      "source": "docs/paper_mapping.md; docs/assignment_alignment.md",
+      "warning": ""
+    },
+    {
+      "slide": 3,
+      "title": "Khung lý thuyết của bài báo nền",
+      "seconds": 45,
+      "speech": "Bài báo nền không đưa ra một thuật toán Monte Carlo để sao chép. Tác giả phân tích lịch sử chuyển giao rủi ro qua bốn thách thức này. Em tái lập có chọn lọc cách tổ chức vấn đề, rồi chuyển thành các đại lượng có thể tính. Phạm vi bảo hiểm được thể hiện qua khoản chi trả và khoảng trống bảo hiểm. Khả năng thanh toán chỉ được xem xét gián tiếp qua các khoản chi trả cực đoan, chưa có mô hình vốn đầy đủ của bên bảo hiểm.",
+      "point": "Phân biệt đóng góp từ bài báo và đóng góp định lượng của đồ án.",
+      "source": "docs/paper_mapping.md",
+      "warning": "Không nói đã tái tạo chính xác kết quả số của bài báo."
+    },
+    {
+      "slide": 4,
+      "title": "Khoảng trống và phạm vi nghiên cứu của đồ án",
+      "seconds": 35,
+      "speech": "Bài báo cung cấp góc nhìn lịch sử về chuyển giao rủi ro. Đồ án bổ sung một thí nghiệm định lượng, có so sánh công bằng và lưu đủ bằng chứng. Việc bài báo không chạy Monte Carlo không phải thiếu sót của bài báo; em cũng không khẳng định đây là khoảng trống chưa ai nghiên cứu.",
+      "point": "Nêu khoảng trống của sản phẩm thực nghiệm DT144, không phóng đại tính mới.",
+      "source": "docs/paper_mapping.md",
+      "warning": ""
+    },
+    {
+      "slide": 5,
+      "title": "Mục tiêu nghiên cứu",
+      "seconds": 30,
+      "speech": "Đồ án có bốn mục tiêu: xây quy trình tái lập; so sánh đủ chiến lược và kịch bản; đánh giá cả chi phí kỳ vọng lẫn rủi ro đuôi; kiểm tra kết luận khi thay giả định. Đây là chỉ số chi phí và rủi ro, không phải độ chính xác của bài toán phân loại.",
+      "point": "Chốt mục tiêu trước khi trình bày dữ liệu và phương pháp.",
+      "source": "docs/assignment_alignment.md; config/scenarios.yaml",
+      "warning": ""
+    },
+    {
+      "slide": 6,
+      "title": "Dữ liệu UGRansome và biến đại diện mức thiệt hại",
+      "seconds": 50,
+      "speech": "Tệp em đang dùng có 149.043 dòng và 14 thuộc tính. Kiểm tra dữ liệu không phát hiện ô thiếu hoặc dòng trùng hoàn toàn. UGRansome là bộ dữ liệu dẫn xuất có nhãn dấu hiệu tổng hợp, chiếm khoảng 26,9 phần trăm. Em dùng cột USD làm biến đại diện mức thiệt hại, không xem mỗi dòng là một hồ sơ bồi thường độc lập. Số dòng cũng không đủ để suy ra tần suất sự cố của một tổ chức.",
+      "point": "Dữ liệu có nguồn rõ ràng, nhưng phải giải thích giới hạn đại diện.",
+      "source": "report/data_manifest.json; DATASET_NOTICE.md",
+      "warning": "Ngày tải, phiên bản và giấy phép bản dữ liệu lưu trên máy còn cần xác minh."
+    },
+    {
+      "slide": 7,
+      "title": "Lý thuyết mô hình tổn thất tổng hợp",
+      "seconds": 40,
+      "speech": "Tổn thất năm dùng mô hình Poisson tổng hợp. Số sự cố N có phân phối Poisson; tổn thất L của mỗi sự cố được lấy từ phân phối mức thiệt hại. Các tổn thất và N được giả định độc lập. Tổng tổn thất G bằng không nếu không có sự cố. Kỳ vọng tổng bằng lambda nhân kỳ vọng mức thiệt hại khi kỳ vọng này hữu hạn. Đây là mô hình mở rộng, không phải thuật toán do bài báo lịch sử đề xuất.",
+      "point": "Phân biệt tần suất, mức thiệt hại và tổng tổn thất năm; nêu điều kiện hữu hạn của kỳ vọng.",
+      "source": "src/simulation.py; src/loss_models.py; docs/experimental_protocol.md",
+      "warning": ""
+    },
+    {
+      "slide": 8,
+      "title": "Lý thuyết tác động của Cyber Control",
+      "seconds": 40,
+      "speech": "Biện pháp bảo vệ được mô hình hóa qua hai tác động. e_f giảm tham số tần suất; e_s giảm mức thiệt hại của mỗi sự cố. Hai tỷ lệ từ không đến một; không mặc định biện pháp loại hết rủi ro. Chi phí bảo vệ được cộng vào tổng chi phí năm. Khi kết hợp bảo hiểm, phí có thể giảm theo tỷ lệ delta đã cấu hình. Đây là giả định về khuyến khích, không phải quan hệ nhân quả suy ra từ dữ liệu.",
+      "point": "Giải thích tác động bảo vệ và chi phí; tách giả định khỏi bằng chứng dữ liệu.",
+      "source": "src/control.py; config/scenarios.yaml",
+      "warning": ""
+    },
+    {
+      "slide": 9,
+      "title": "Mô hình Cyber Insurance và tổng chi phí",
+      "seconds": 40,
+      "speech": "Mức khấu trừ áp dụng lên tổng tổn thất năm sau bảo vệ. Bên bảo hiểm trả tỷ lệ q của lớp tổn thất trên mức khấu trừ nhưng không vượt hạn mức M. Khoản chi trả tối đa là q nhân M, không phải M khi q nhỏ hơn một. Tổn thất giữ lại bằng tổn thất trước bảo hiểm trừ khoản chi trả. Tổng chi phí gồm chi phí bảo vệ, phí bảo hiểm sau giảm phí và tổn thất giữ lại. Mô hình chưa biểu diễn đủ điều khoản loại trừ thực tế.",
+      "point": "Trình bày rõ ký hiệu, cách áp dụng và giới hạn hợp đồng mô phỏng.",
+      "source": "src/insurance.py; src/strategies.py; metadata.json → insurance_basis",
+      "warning": ""
+    },
+    {
+      "slide": 10,
+      "title": "Quy trình mô phỏng Monte Carlo và tổng chi phí năm",
+      "seconds": 55,
+      "speech": "Mỗi năm em sinh số sự cố theo Poisson, rồi cộng mức thiệt hại của các sự cố để có tổng tổn thất năm. Biện pháp bảo vệ có hai tác động riêng: giảm tần suất và giảm mức thiệt hại. Bảo hiểm chi trả theo mức khấu trừ, hạn mức và tỷ lệ chia sẻ đã cấu hình. Tổng chi phí gồm chi phí bảo vệ, phí bảo hiểm và tổn thất giữ lại. Hợp đồng áp dụng trên tổng tổn thất cả năm, không phải trên từng sự cố.",
+      "point": "Giải thích tổn thất giữ lại và cách áp dụng hợp đồng.",
+      "source": "metadata.json → insurance_basis; config/scenarios.yaml",
+      "warning": "Lọc Poisson dùng chung tập sự cố tiềm năng để ghép cặp các chiến lược; không thay đổi phân phối biên."
+    },
+    {
+      "slide": 11,
+      "title": "Chỉ số đánh giá chi phí và rủi ro",
+      "seconds": 45,
+      "speech": "Chi phí kỳ vọng được ước lượng bằng trung bình tổng chi phí qua các năm mô phỏng. VaR là ước lượng phân vị, dùng nội suy tuyến tính. CVaR lấy đúng khối lượng phần đuôi trên, có trọng số biên khi cần, thay vì lấy mọi quan sát lớn hơn VaR. Rủi ro còn lại là tỷ số kỳ vọng tổn thất giữ lại trên kỳ vọng tổn thất ban đầu. Khoảng tin cậy Student-t giữa các lần chạy phản ánh nhiễu Monte Carlo có điều kiện, khác với mức phân vị 95% hoặc 99%.",
+      "point": "Phân biệt VaR với CVaR; phân biệt tổn thất giữ lại với tổng chi phí.",
+      "source": "src/metrics.py; seed_aggregation_ci95.csv",
+      "warning": ""
+    },
+    {
+      "slide": 12,
+      "title": "Chi phí kỳ vọng qua ba kịch bản rủi ro",
+      "seconds": 60,
+      "speech": "Đây là ảnh xuất trực tiếp từ project, dùng Lognormal cơ sở. Trục ngang là bốn chiến lược; màu phân biệt ba kịch bản; trục dọc là USD đại diện mỗi năm. Thanh sai số là CI95 giữa các lần chạy. Ở rủi ro cao, chi phí kỳ vọng Risk Retention khoảng 700,4 nghìn, Control + Insurance khoảng 313,6 nghìn. Không đọc nối các điểm như quan hệ liên tục giữa chiến lược. Slide sau minh họa Gamma, vì vậy cần nói rõ khi đổi phân phối.",
+      "point": "Chỉ lần lượt trục, chú giải, thanh sai số và một so sánh; không đọc toàn bộ hình.",
+      "source": "figures/expected_cost_ci95.png; seed_aggregation_ci95.csv → lognormal",
+      "warning": "Đơn vị ảnh là USD/năm, không phải nghìn USD. Thứ hạng trung bình chưa chứng minh khác biệt có ý nghĩa thống kê."
+    },
+    {
+      "slide": 13,
+      "title": "Chi phí và rủi ro đuôi ở kịch bản rủi ro cao",
+      "seconds": 55,
+      "speech": "Hai biểu đồ cùng dùng Gamma ở kịch bản rủi ro cao, đơn vị nghìn USD đại diện mỗi năm. Trái là chi phí kỳ vọng, phải là CVaR95; thanh sai số là CI95 giữa các lần chạy. CVaR95 của Risk Retention khoảng 254,6 nghìn; Control + Insurance là 54,8 nghìn, giảm 78,5 phần trăm. Nhưng chi phí kỳ vọng của kết hợp là 37,2 nghìn, cao hơn Cyber Insurance với 28,8 nghìn. Gamma / cao — E[C] thấp nhất: Cyber Insurance; CVaR95 thấp nhất: Control + Insurance. Cần đọc cả trung bình và rủi ro đuôi thay vì dùng một chỉ số duy nhất.",
+      "point": "So sánh cùng một chiến lược ở hai biểu đồ; hai trục ngang có thang đo riêng.",
+      "source": "figures/gamma_high_cost_risk.png; seed_aggregation_ci95.csv → gamma/high",
+      "warning": "CI95 chỉ phản ánh nhiễu Monte Carlo có điều kiện; tỷ lệ giảm không phải hiệu quả nhân quả đã kiểm định."
+    },
+    {
+      "slide": 14,
+      "title": "So sánh chi phí giữa ba kịch bản rủi ro",
+      "seconds": 45,
+      "speech": "Bảng này giữ Gamma và thay kịch bản. Chiến lược có chi phí kỳ vọng thấp nhất trong lần chạy này: Thấp: Risk Retention; Vừa: Risk Retention; Cao: Cyber Insurance. Em không diễn giải thứ hạng trung bình thành khuyến nghị cho mọi tổ chức. Tổ chức có mức chấp nhận rủi ro khác vẫn có thể trả nhiều hơn để giảm CVaR.",
+      "point": "Đọc thứ hạng theo chi phí kỳ vọng và liên hệ với mức chấp nhận rủi ro.",
+      "source": "seed_aggregation_ci95.csv → gamma, expected_cost_mean",
+      "warning": "Thứ hạng theo chi phí kỳ vọng, không phải theo CVaR hay mọi tiêu chí."
+    },
+    {
+      "slide": 15,
+      "title": "Rủi ro mô hình và độ nhạy theo phân phối tổn thất",
+      "seconds": 60,
+      "speech": "Trung bình USD quan sát khoảng 14,86 nghìn, trong khi kỳ vọng lý thuyết của Lognormal đã ước lượng khoảng 290,71 nghìn, chênh 19,6 lần. Vì vậy em giữ phần chẩn đoán rủi ro mô hình. Gamma có AIC thấp hơn trong các phân phối ứng viên, nhưng AIC chỉ so sánh tương đối trên dữ liệu ước lượng. Chưa có bằng chứng Gamma mô tả đúng tổn thất cực đoan ngoài mẫu. Chọn phân phối cũng có thể làm đổi chiến lược có chi phí kỳ vọng thấp nhất.",
+      "point": "Đây là phát hiện phân tích lỗi, không phải số liệu cần che đi.",
+      "source": "distribution_diagnostics.csv; metadata.json → candidate_fits",
+      "warning": "Không dùng AIC để tuyên bố Gamma đúng thực tế. Pareto ước lượng có tham số dạng < 1 nên kỳ vọng lý thuyết không hữu hạn."
+    },
+    {
+      "slide": 16,
+      "title": "Phân tích độ nhạy của các tham số mô hình",
+      "seconds": 50,
+      "speech": "Đây là ảnh độ nhạy từ project. Em giảm hoặc tăng từng tham số 50%, giữ các phần còn lại. Hệ số một là cấu hình gốc. Trục dọc là CVaR95 tuyệt đối, không phải phần trăm thay đổi. Đường đi lên nghĩa là rủi ro đuôi tăng; đường đi xuống nghĩa là giảm. Độ dốc lớn cho thấy kết quả nhạy hơn với tham số đó. Các đường thể hiện những thí nghiệm thay từng tham số, không phải thay tất cả đồng thời.",
+      "point": "Đọc trục, hệ số gốc và đường nhạy nhất; giữ điều kiện Lognormal, rủi ro cao, Control + Insurance.",
+      "source": "figures/sensitivity_parameters.png; sensitivity_runs.csv; metadata.json → random_protocol",
+      "warning": "Đây là biến động trong mô hình với luồng ngẫu nhiên được kiểm soát, không phải hiệu quả thực địa."
+    },
+    {
+      "slide": 17,
+      "title": "Phân tích loại bỏ thành phần bảo vệ",
+      "seconds": 45,
+      "speech": "Hình từ project giữ đủ ba kịch bản, mỗi nhóm cột là một biến thể. Ở rủi ro cao, bỏ tác động giảm mức thiệt hại làm CVaR95 thay đổi khoảng 69,0 phần trăm so với mô hình đầy đủ. Khi bỏ một tác động bảo vệ, chi phí bảo vệ giữ nguyên; khi bỏ bảo hiểm thì bỏ cả phí bảo hiểm. Đây là can thiệp trong mô hình, chưa chứng minh hiệu quả thực tế.",
+      "point": "Chọn đúng màu kịch bản cao rồi so cột đầy đủ với cột bỏ giảm mức thiệt hại.",
+      "source": "figures/ablation.png; ablation_runs.csv → high, mean across seeds",
+      "warning": "Hình thể hiện CVaR95; chi phí kỳ vọng từng biến thể vẫn lưu trong CSV, không được suy từ chiều cao cột."
+    },
+    {
+      "slide": 18,
+      "title": "Tối ưu hóa phân bổ nguồn lực dưới ràng buộc ngân sách",
+      "seconds": 60,
+      "speech": "Em duyệt lưới mức đầu tư bảo vệ và hệ số hạn mức, chỉ giữ phương án có chi phí cố định không quá 35.000 USD đại diện. Hàm mục tiêu kết hợp chi phí kỳ vọng và CVaR với trọng số 0,10. Chọn trên các giá trị khởi tạo [42, 123, 2026], rồi đánh giá lại bằng [10042, 10123, 12026]. Đây là kết quả trong lưới thử theo giả định hiện tại, chưa phải quyết định tối ưu ổn định cho doanh nghiệp thật.",
+      "point": "Nêu hàm mục tiêu, ngân sách, tách lần chạy chọn/đánh giá và khoảng tin cậy.",
+      "source": "optimization_best.csv; metadata.json → optimization",
+      "warning": "Phí bảo hiểm tỷ lệ với hạn mức là giả định tuyến tính. Ngân sách không phải trần tổng chi phí cả năm."
+    },
+    {
+      "slide": 19,
+      "title": "Kiểm chứng tính đúng đắn và khả năng tái lập",
+      "seconds": 40,
+      "speech": "Lần chạy này có 98 kiểm thử đạt. Các bước tính toán và xuất báo cáo mất khoảng 103,26 giây, chưa gồm tạo slide và ZIP; thực nghiệm chính khoảng 18,63 giây, đã gồm lưu mẫu. Có kiểm tra khoản chi trả, tổn thất giữ lại, ngân sách và CVaR khi nhiều giá trị bằng không. Cấu hình và mẫu mô phỏng được lưu để truy nguyên từng con số.",
+      "point": "Thời gian là phép đo trên máy hiện tại, không hứa hẹn tốc độ chung.",
+      "source": "pipeline_log.json; metadata.json; tests/",
+      "warning": "Số kiểm thử và thời gian lấy từ nhật ký của đúng lần chạy."
+    },
+    {
+      "slide": 20,
+      "title": "Diễn giải kết quả và ý nghĩa ra quyết định",
+      "seconds": 40,
+      "speech": "Kết quả thể hiện sự đánh đổi giữa chi phí và rủi ro. Gamma / cao — E[C] thấp nhất: Cyber Insurance; CVaR95 thấp nhất: Control + Insurance. Khi đổi phân phối, quy mô tổn thất và lựa chọn có thể đổi. Khung này giúp nhìn rõ điều kiện đằng sau quyết định, không cung cấp một khuyến nghị cố định cho mọi doanh nghiệp.",
+      "point": "Giải thích điều kết quả cho phép nói và điều chưa cho phép nói.",
+      "source": "seed_aggregation_ci95.csv; convergence_summary.csv",
+      "warning": ""
+    },
+    {
+      "slide": 21,
+      "title": "Giới hạn dữ liệu, mô hình và khả năng áp dụng",
+      "seconds": 40,
+      "speech": "Có năm giới hạn ảnh hưởng trực tiếp đến kết luận. Dữ liệu chưa phải hồ sơ bồi thường độc lập; tần suất còn là giả định; biện pháp bảo vệ và hợp đồng chưa được hiệu chỉnh thực địa. Poisson bỏ qua tương quan và sự cố hệ thống. Khoảng tin cậy giữa các lần chạy chưa bao gồm bất định của ước lượng tham số và dữ liệu nguồn. Đây là khung thí nghiệm để kiểm chứng, so sánh giả định, chưa phải công cụ báo giá bảo hiểm.",
+      "point": "Nói giới hạn cụ thể, gắn với tác động lên kết luận.",
+      "source": "docs/paper_mapping.md; DATASET_NOTICE.md",
+      "warning": ""
+    },
+    {
+      "slide": 22,
+      "title": "Kết luận và định hướng phát triển",
+      "seconds": 35,
+      "speech": "Em rút ra ba điểm. Thứ nhất, chi phí kỳ vọng thấp nhất chưa chắc có rủi ro đuôi thấp nhất. Thứ hai, phân phối tổn thất làm đổi quy mô chi phí và lựa chọn chiến lược. Thứ ba, tối ưu hóa cần công khai ngân sách, giả định và độ ổn định. Phân tích hội tụ còn cho thấy đuôi Lognormal chưa ổn định qua các cỡ mẫu. Bước tiếp theo là tăng số lần chạy, nghiên cứu bất định tham số và bổ sung dữ liệu phù hợp hơn.",
+      "point": "Kết thúc bằng kết luận dựa trên kết quả, không bằng khẩu hiệu.",
+      "source": "seed_aggregation_ci95.csv; optimization_best.csv; convergence_summary.csv",
+      "warning": ""
+    },
+    {
+      "slide": 23,
+      "title": "Tài liệu tham khảo",
+      "seconds": 20,
+      "speech": "Nguồn đã dùng gồm bài báo nền, nghiên cứu và bộ dữ liệu UGRansome, cùng đề DT144. Em phân biệt nguồn nghiên cứu với dữ liệu thực nghiệm và lưu mã kiểm tra cho bản dữ liệu trên máy. Thông tin chưa kiểm chứng được ghi rõ là chưa xác minh.",
+      "point": "Chỉ liệt kê nguồn gắn với đề tài DT144.",
+      "source": "docs/paper_mapping.md; DATASET_NOTICE.md",
+      "warning": ""
+    },
+    {
+      "slide": 24,
+      "title": "Cảm ơn",
+      "seconds": 10,
+      "speech": "Em xin kết thúc phần trình bày. Em cảm ơn thầy cô đã lắng nghe và mong nhận được góp ý về dữ liệu, giả định và thiết kế thực nghiệm.",
+      "point": "Dừng để nhận câu hỏi; chỉ mở phụ lục khi cần.",
+      "source": "Không có số liệu mới",
+      "warning": ""
+    },
+    {
+      "slide": 25,
+      "title": "Bảng tra nhanh số liệu ở kịch bản rủi ro cao",
+      "seconds": 0,
+      "speech": "Chỉ mở phụ lục khi cần đối chiếu con số cụ thể. Nói rõ mô hình, kịch bản rủi ro cao, chỉ số và đơn vị. E[C], CI, VaR95 và CVaR95 tính theo nghìn USD đại diện; rủi ro còn lại tính theo phần trăm. Cột ± CI95 là nửa độ rộng khoảng tin cậy Student-t quanh chi phí kỳ vọng. Rủi ro còn lại là kỳ vọng tổn thất giữ lại chia kỳ vọng tổn thất ban đầu trong cùng mô hình và kịch bản.",
+      "point": "Dùng để đối chiếu, không đọc toàn bảng trong phần chính.",
+      "source": "seed_aggregation_ci95.csv",
+      "warning": ""
+    },
+    {
+      "slide": 26,
+      "title": "Ma trận thí nghiệm được giữ cố định trước khi so sánh",
+      "seconds": 0,
+      "speech": "Ma trận chính có 72 tổ hợp. Mỗi tổ hợp gồm 20.000 năm mô phỏng, tổng cộng 1,44 triệu năm. Các giá trị khởi tạo ngẫu nhiên được dùng cho tất cả kịch bản và chiến lược. Lognormal là mô hình cơ sở theo cấu hình; Gamma là biến thể có AIC thấp hơn. Em lưu mẫu mô phỏng và chỉ số theo từng tổ hợp để kiểm tra lại, không chỉ giữ trung bình cuối cùng.",
+      "point": "72 tổ hợp không phải 72 tổ chức thật; đây là kích thước ma trận mô phỏng.",
+      "source": "metadata.json; experiment_results.csv",
+      "warning": ""
+    },
+    {
+      "slide": 27,
+      "title": "So sánh ghép cặp và khoảng tin cậy của chênh lệch chi phí",
+      "seconds": 0,
+      "speech": "Em tính chênh lệch chi phí trong từng cặp lần chạy trước, rồi tính trung bình và khoảng tin cậy giữa các cặp. Cách này phù hợp khi các chiến lược dùng chung sự cố mô phỏng. Dấu âm nghĩa là rẻ hơn tự giữ. Khoảng tin cậy chỉ phản ánh bất định Monte Carlo có điều kiện, chưa bao gồm bất định dữ liệu và chưa hiệu chỉnh nhiều phép so sánh.",
+      "point": "Đọc dấu, khoảng tin cậy và phạm vi của kết luận.",
+      "source": "paired_comparisons_ci95.csv → gamma/high/expected_cost",
+      "warning": ""
+    },
+    {
+      "slide": 28,
+      "title": "Phân tích hội tụ theo số năm mô phỏng",
+      "seconds": 0,
+      "speech": "Em khai báo trước ba cỡ mẫu và chạy đủ các cấu hình. Hình rút riêng Control + Insurance ở rủi ro cao, hai ô là Gamma và Lognormal với thang dọc riêng. Trục ngang dùng thang logarit. Cần đọc cả CVaR và thanh sai số, không so chiều cao hai ô như cùng một thang. Các cỡ mẫu dùng lại giá trị khởi tạo không phải các lần chạy độc lập để gộp khoảng tin cậy. Khoảng rộng hoặc trung bình biến động cho thấy bằng chứng hội tụ còn hạn chế.",
+      "point": "Không tuyên bố hội tụ chỉ vì tăng n; đọc đúng hai thang dọc riêng.",
+      "source": "figures/convergence.png; convergence_runs.csv; convergence_summary.csv",
+      "warning": ""
+    },
+    {
+      "slide": 29,
+      "title": "Trình diễn bằng dòng lệnh — không cần trang web",
+      "seconds": 0,
+      "speech": "Em chạy run_demo.bat để hiện dữ liệu và kết quả bằng dòng lệnh. Mục A có nguồn và mã kiểm tra; C có chi phí, VaR, CVaR và từng lần chạy; E có độ nhạy, loại bỏ thành phần và tối ưu hóa. Em đổi sang kịch bản thấp, rồi sang Lognormal để thấy kết luận thay đổi. Không mở trang web hoặc tải dữ liệu lên mạng. Nếu thiếu thời gian, dùng bản xuất đã lưu thay vì chạy lại toàn bộ quy trình.",
+      "point": "Mở sẵn cửa sổ dòng lệnh và report/Ket_qua_terminal.txt trước buổi bảo vệ.",
+      "source": "README.md; results/latest.json",
+      "warning": ""
+    }
+  ],
+  "artifacts_sha256": {
+    "DT144_Bao_ve.pdf": "7a7e096bb54dcebc9fecd0481d11006de22ca31ce442a7483782a3e875918bb0",
+    "DT144_Bao_ve.pptx": "920a21022cb7dfc79000267a42b8dec3fc50c34f7f1ba62032f7350aeaabe968",
+    "Huong_dan_thuyet_trinh.docx": "98b9d8f06da71698771b4f6a3eea52ee25888392879311d3b50c3a32092b9b60",
+    "Huong_dan_thuyet_trinh.md": "da001e569972f8a1abe044485dee45b13688c31cf78af02a059fb61bae33bd40",
+    "Ket_qua_tung_seed.csv": "da32e512631d8e9223231b9c7e8f8fc540f5a11e6498d1374a2679676465cf2f",
+    "Tong_quan_slide.png": "9ec53cd6ff81155553b15a9c8e34427559d472fadf4b686117de718b6cfd934b",
+    "slide_previews/slide_01.png": "b7bc4de206f07cbd497349bd66fb4c93246461270aac071cb0a435d15860a896",
+    "slide_previews/slide_02.png": "228d6865ed0b17b9eb3ac65659a77e63315ebb26ea89202570e036f3c325eeca",
+    "slide_previews/slide_03.png": "67abaed0435c6d3a8084fd274d8eec3b79491af700ce2aeae46507162a223318",
+    "slide_previews/slide_04.png": "c1d4e20c7eb55ed0bfc0e78b4fc104604579a4dcac7f1b73b6b85bc86480b2c9",
+    "slide_previews/slide_05.png": "cdd865c728f179284a2bde2ab7881210e115f2a32ba5f7a6fc5f48d045db2e7f",
+    "slide_previews/slide_06.png": "7adb011899bb14660e72dbabd45a36bc927bff13c8c95858d55a81aa094e754b",
+    "slide_previews/slide_07.png": "026899ad7430e1e6081b7fc1ea1d416425b10df8c8c0567f44ab0744073e6576",
+    "slide_previews/slide_08.png": "068e3051ec6ddfa95e02938d7c3f48ab19a47c94bff69d85931f6f6a250ff269",
+    "slide_previews/slide_09.png": "96625d48d91e7ec59da8ce260ce0102d1ab6cfd2c60d6365868b92ad917d21db",
+    "slide_previews/slide_10.png": "c8918f2752ad552fb017da441f31ae2ac5210e03fe6071e6d9f7786a0ada1b2b",
+    "slide_previews/slide_11.png": "bfb29b6730ab2c7b66ee337a77e2042c79f302e12b2935cf56df17ffdfabe6f3",
+    "slide_previews/slide_12.png": "1e97c3d28863322e4560c47ab20c13898e2cc52baf48e71bf9486318cbc7560f",
+    "slide_previews/slide_13.png": "22615227db4988655f8f1596e07967372d4c89cd10c482b191ee76ca0fba9b3b",
+    "slide_previews/slide_14.png": "fa38417c15312b90b72cc18a2b16b91df866fdd7dc23c924fe9b3a55d6f9bb2a",
+    "slide_previews/slide_15.png": "6e6f9a52521edbc60f095480ac7e725e33fd01f29e0fbf7a153d79456414e689",
+    "slide_previews/slide_16.png": "866a33946bc6bbfbab190822fb5783ff7a036f433a8c2e0f2e38b59d9851de42",
+    "slide_previews/slide_17.png": "e40ee1a33a40ac5985c459f77781630f484413f2046a52c3fbde482b53c5fddb",
+    "slide_previews/slide_18.png": "a5c6b1b6f1ba7464f02c66fae4c1d430b5040db0e19e9db47eec469bab16f3ef",
+    "slide_previews/slide_19.png": "63fa6ac0ecb9ad8b83e80f06749165323602f0e5f1fdc9660f2906330662f738",
+    "slide_previews/slide_20.png": "f036c1555a9eed1e31c066897585a4e5cde60aa20706c625bac88a05ad95de9e",
+    "slide_previews/slide_21.png": "b97963752bcf611486e809170c98355beb3651ba614cda24cff41884169515b8",
+    "slide_previews/slide_22.png": "b110b4eed98368efd5b019e902bf4a6207d82e1cc0ab7a6b66fbfc682451cc96",
+    "slide_previews/slide_23.png": "35a5c7b920207f4c002b9188f70a9c71c20094aadd8ba2862842dde457f10ad1",
+    "slide_previews/slide_24.png": "6b412977bcd6cfa585b788e8733e21cc83197736cc7bf3496f49cc4e642a4141",
+    "slide_previews/slide_25.png": "cdbbec736019c313ba853202d73c5d57bc283c5995b9e3d5722ab0057602ac7e",
+    "slide_previews/slide_26.png": "989d8185975ca9d43368a523d4160fac63cf5338da441704d566eb0e9965dbb7",
+    "slide_previews/slide_27.png": "02aa4b0becf34a1573f0fe506ae1c0e3eb0fa1b90ebd6d7c9c52df097acb5427",
+    "slide_previews/slide_28.png": "2c4f37181548d3f9b8a8a89ff93cbc9e4f722475df1199458073c195ad8b5f53",
+    "slide_previews/slide_29.png": "89714dc5856a014caffe78f51acc12102c4d729da907e740b909a0015eb54057"
+  },
+  "layout_validation": {
+    "all_elements_within_canvas": true,
+    "canvas": [
+      1600,
+      900
+    ]
+  }
+}

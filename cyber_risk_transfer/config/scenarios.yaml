@@ -1,0 +1,83 @@
+data:
+  loss_column: USD
+  demo_rows: 8000
+  provenance: external_kaggle_derived_with_synthetic_signatures
+  note: 'UGRansome USD is a proxy, not independent observed insurance claims. Frequency and policy terms are assumptions.'
+
+experiment:
+  n_simulations: 20000
+  seeds: [42, 123, 2026]
+
+convergence:
+  sample_sizes: [5000, 20000, 100000]
+
+frequency:
+  lambda: 0.90
+
+loss_model:
+  baseline: lognormal
+
+optimization:
+  budget: 35000.0
+  risk_weight: 0.10
+  control_intensities: [0.0, 0.5, 1.0]
+  coverage_multipliers: [0.0, 0.5, 1.0, 2.0]
+  evaluation_seeds: [10042, 10123, 12026]
+
+sensitivity:
+  multipliers: [0.5, 1.0, 1.5]
+  parameters: [frequency, severity, effectiveness, control_cost, premium, deductible, limit]
+
+scenarios:
+  low:
+    frequency_multiplier: 0.60
+    severity_multiplier: 0.75
+  medium:
+    frequency_multiplier: 1.00
+    severity_multiplier: 1.00
+  high:
+    frequency_multiplier: 1.80
+    severity_multiplier: 1.70
+
+# Các tham số control/policy dưới đây là giả định thực nghiệm có thể cấu hình,
+# KHÔNG phải con số do bài báo Woods & Wolff công bố.
+strategies:
+  self_retain:
+    control_frequency_reduction: 0.0
+    control_severity_reduction: 0.0
+    control_cost: 0.0
+    premium: 0.0
+    premium_discount_rate: 0.0
+    deductible: 0.0
+    limit: 0.0
+    coinsurance: 1.0
+
+  control:
+    control_frequency_reduction: 0.25
+    control_severity_reduction: 0.40
+    control_cost: 15000.0
+    premium: 0.0
+    premium_discount_rate: 0.0
+    deductible: 0.0
+    limit: 0.0
+    coinsurance: 1.0
+
+  insurance:
+    control_frequency_reduction: 0.0
+    control_severity_reduction: 0.0
+    control_cost: 0.0
+    premium: 18000.0
+    premium_discount_rate: 0.0
+    deductible: 10000.0
+    limit: 250000.0
+    coinsurance: 0.90
+
+  control_plus_insurance:
+    control_frequency_reduction: 0.25
+    control_severity_reduction: 0.40
+    control_cost: 15000.0
+    premium: 18000.0
+    premium_discount_rate: 0.10
+    deductible: 10000.0
+    limit: 250000.0
+    coinsurance: 0.90

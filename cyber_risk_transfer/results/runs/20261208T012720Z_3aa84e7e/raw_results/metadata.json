@@ -1,0 +1,254 @@
+{
+  "data_source": "file:losses.csv",
+  "created_at_utc": "2026-12-08T01:28:22.021932+00:00",
+  "data_sha256": "ed4c9a171c3a7b87caea4dd2351c25a810ea961a098689db09323d5bae949ff4",
+  "input_manifest": {
+    "dataset": "UGRansome",
+    "source": "https://www.kaggle.com/datasets/nkongolo/ugransome-dataset",
+    "license": "Unverified for local snapshot; verify Kaggle terms before redistribution",
+    "prepared_at_utc": "2026-12-08T01:27:26.719777+00:00",
+    "retrieval_date_recorded": null,
+    "version": "local snapshot identified by SHA-256; Kaggle version unverified",
+    "raw_file": "data\\raw\\ugransome.csv",
+    "raw_sha256": "5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7",
+    "processed_loss_sha256": "ed4c9a171c3a7b87caea4dd2351c25a810ea961a098689db09323d5bae949ff4",
+    "cleaned_sha256": "28f034ab8603ee556ad2ed11a4c20366b24319ee609fa19975a126386a0d427f",
+    "rows_raw": 149043,
+    "columns": 14,
+    "column_names": [
+      "Time",
+      "Protocol",
+      "Flag",
+      "Family",
+      "Clusters",
+      "SeedAddress",
+      "ExpAddress",
+      "BTC",
+      "USD",
+      "Netflow_Bytes",
+      "IPaddress",
+      "Threats",
+      "Port",
+      "Prediction"
+    ],
+    "missing_cells": 0,
+    "missing_rate": 0.0,
+    "duplicate_rows": 0,
+    "duplicate_rate": 0.0,
+    "missing_by_column": {
+      "Time": 0,
+      "Protocol": 0,
+      "Flag": 0,
+      "Family": 0,
+      "Clusters": 0,
+      "SeedAddress": 0,
+      "ExpAddress": 0,
+      "BTC": 0,
+      "USD": 0,
+      "Netflow_Bytes": 0,
+      "IPaddress": 0,
+      "Threats": 0,
+      "Port": 0,
+      "Prediction": 0
+    },
+    "usd_statistics": {
+      "count": 149043.0,
+      "mean": 14863.441114309293,
+      "std": 26849.434658922026,
+      "min": 1.0,
+      "25%": 512.0,
+      "50%": 4321.0,
+      "75%": 18454.0,
+      "max": 126379.0
+    },
+    "prediction_counts": {
+      "S": 66380,
+      "A": 42561,
+      "SS": 40102
+    },
+    "usd_unique": 5267,
+    "invalid_usd_rows": 0,
+    "rows_clean_positive_usd": 149043,
+    "cleaned_columns": [
+      "Time",
+      "Protocol",
+      "Flag",
+      "Family",
+      "Clusters",
+      "SeedAddress",
+      "ExpAddress",
+      "BTC",
+      "USD",
+      "Netflow_Bytes",
+      "IPaddress",
+      "Threats",
+      "Port",
+      "Prediction"
+    ],
+    "loss_column": "USD",
+    "note": "UGRansome is a derived anomaly-detection dataset including synthetic signatures. USD is a severity proxy, not verified independent insurance claims. Annual frequency is an assumption."
+  },
+  "metric_definition": "VaR: linear sample quantile; CVaR: empirical Expected Shortfall with fractional tail boundary",
+  "insurance_basis": "annual aggregate deductible and pre-coinsurance coverage layer limit",
+  "random_protocol": {
+    "version": "poisson_thinning_crn_v1",
+    "frequency_bound": 2.43,
+    "scope": "same seed/model/n/envelope across scenarios and strategies; independent seeds"
+  },
+  "n_loss_records": 149043,
+  "candidate_fits": [
+    {
+      "distribution": "gamma",
+      "aic": 2943224.597287805,
+      "shape": 0.3208222602756003,
+      "scale": 46329.207647689254
+    },
+    {
+      "distribution": "lognormal",
+      "aic": 2998981.3131922213,
+      "sigma": 3.1935479685214077,
+      "mu": 7.48070776501468
+    },
+    {
+      "distribution": "pareto",
+      "aic": 3127830.8827327057,
+      "shape": 0.13367719090387936,
+      "scale": 1.0
+    }
+  ],
+  "elapsed_seconds": 18.766782900085673,
+  "paper_framework": {
+    "coverage": "deductible, coverage_limit, coinsurance, payout, coverage_ratio, coverage_gap_ratio, limit_hit_rate",
+    "solvency_proxy": "payout VaR/CVaR and payout/premium loss_ratio_proxy; not a full insurer solvency model",
+    "data_collection": "dataset validation, quality manifest, EDA and loss-distribution fitting",
+    "incentives": "frequency/severity control reductions plus configurable synthetic premium discount"
+  },
+  "runtime": {
+    "python_version": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD"
+  },
+  "config": {
+    "data": {
+      "loss_column": "USD",
+      "demo_rows": 8000,
+      "provenance": "external_kaggle_derived_with_synthetic_signatures",
+      "note": "UGRansome USD is a proxy, not independent observed insurance claims. Frequency and policy terms are assumptions."
+    },
+    "experiment": {
+      "n_simulations": 20000,
+      "seeds": [
+        42,
+        123,
+        2026
+      ]
+    },
+    "convergence": {
+      "sample_sizes": [
+        5000,
+        20000,
+        100000
+      ]
+    },
+    "frequency": {
+      "lambda": 0.9
+    },
+    "loss_model": {
+      "baseline": "lognormal"
+    },
+    "optimization": {
+      "budget": 35000.0,
+      "risk_weight": 0.1,
+      "control_intensities": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "coverage_multipliers": [
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "evaluation_seeds": [
+        10042,
+        10123,
+        12026
+      ]
+    },
+    "sensitivity": {
+      "multipliers": [
+        0.5,
+        1.0,
+        1.5
+      ],
+      "parameters": [
+        "frequency",
+        "severity",
+        "effectiveness",
+        "control_cost",
+        "premium",
+        "deductible",
+        "limit"
+      ]
+    },
+    "scenarios": {
+      "low": {
+        "frequency_multiplier": 0.6,
+        "severity_multiplier": 0.75
+      },
+      "medium": {
+        "frequency_multiplier": 1.0,
+        "severity_multiplier": 1.0
+      },
+      "high": {
+        "frequency_multiplier": 1.8,
+        "severity_multiplier": 1.7
+      }
+    },
+    "strategies": {
+      "self_retain": {
+        "control_frequency_reduction": 0.0,
+        "control_severity_reduction": 0.0,
+        "control_cost": 0.0,
+        "premium": 0.0,
+        "premium_discount_rate": 0.0,
+        "deductible": 0.0,
+        "limit": 0.0,
+        "coinsurance": 1.0
+      },
+      "control": {
+        "control_frequency_reduction": 0.25,
+        "control_severity_reduction": 0.4,
+        "control_cost": 15000.0,
+        "premium": 0.0,
+        "premium_discount_rate": 0.0,
+        "deductible": 0.0,
+        "limit": 0.0,
+        "coinsurance": 1.0
+      },
+      "insurance": {
+        "control_frequency_reduction": 0.0,
+        "control_severity_reduction": 0.0,
+        "control_cost": 0.0,
+        "premium": 18000.0,
+        "premium_discount_rate": 0.0,
+        "deductible": 10000.0,
+        "limit": 250000.0,
+        "coinsurance": 0.9
+      },
+      "control_plus_insurance": {
+        "control_frequency_reduction": 0.25,
+        "control_severity_reduction": 0.4,
+        "control_cost": 15000.0,
+        "premium": 18000.0,
+        "premium_discount_rate": 0.1,
+        "deductible": 10000.0,
+        "limit": 250000.0,
+        "coinsurance": 0.9
+      }
+    }
+  },
+  "experiment_id": "20261208T012720Z_3aa84e7e"
+}

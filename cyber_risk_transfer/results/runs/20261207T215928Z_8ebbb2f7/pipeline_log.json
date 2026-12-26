@@ -1,0 +1,86 @@
+{
+  "steps": [
+    {
+      "command": [
+        "scripts/validate_data.py"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"rows_raw\": 149043,\n  \"columns\": 14,\n  \"column_names\": [\n    \"Time\",\n    \"Protocol\",\n    \"Flag\",\n    \"Family\",\n    \"Clusters\",\n    \"SeedAddress\",\n    \"ExpAddress\",\n    \"BTC\",\n    \"USD\",\n    \"Netflow_Bytes\",\n    \"IPaddress\",\n    \"Threats\",\n    \"Port\",\n    \"Prediction\"\n  ],\n  \"missing_cells\": 0,\n  \"missing_rate\": 0.0,\n  \"duplicate_rows\": 0,\n  \"duplicate_rate\": 0.0,\n  \"missing_by_column\": {\n    \"Time\": 0,\n    \"Protocol\": 0,\n    \"Flag\": 0,\n    \"Family\": 0,\n    \"Clusters\": 0,\n    \"SeedAddress\": 0,\n    \"ExpAddress\": 0,\n    \"BTC\": 0,\n    \"USD\": 0,\n    \"Netflow_Bytes\": 0,\n    \"IPaddress\": 0,\n    \"Threats\": 0,\n    \"Port\": 0,\n    \"Prediction\": 0\n  },\n  \"usd_statistics\": {\n    \"count\": 149043.0,\n    \"mean\": 14863.441114309293,\n    \"std\": 26849.434658922026,\n    \"min\": 1.0,\n    \"25%\": 512.0,\n    \"50%\": 4321.0,\n    \"75%\": 18454.0,\n    \"max\": 126379.0\n  },\n  \"prediction_counts\": {\n    \"S\": 66380,\n    \"A\": 42561,\n    \"SS\": 40102\n  },\n  \"usd_unique\": 5267,\n  \"invalid_usd_rows\": 0,\n  \"dataset\": \"UGRansome\",\n  \"source\": \"https://www.kaggle.com/datasets/nkongolo/ugransome-dataset\",\n  \"license\": \"Unverified for local snapshot; verify Kaggle terms before redistribution\",\n  \"raw_sha256\": \"5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7\",\n  \"positive_usd_rows\": 149043,\n  \"non_numeric_or_missing_usd_rows\": 0\n}\n"
+    },
+    {
+      "command": [
+        "scripts/prepare_data.py"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"dataset\": \"UGRansome\",\n  \"source\": \"https://www.kaggle.com/datasets/nkongolo/ugransome-dataset\",\n  \"license\": \"Unverified for local snapshot; verify Kaggle terms before redistribution\",\n  \"prepared_at_utc\": \"2026-12-07T21:59:34.447591+00:00\",\n  \"retrieval_date_recorded\": null,\n  \"version\": \"local snapshot identified by SHA-256; Kaggle version unverified\",\n  \"raw_file\": \"data\\\\raw\\\\ugransome.csv\",\n  \"raw_sha256\": \"5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7\",\n  \"processed_loss_sha256\": \"ed4c9a171c3a7b87caea4dd2351c25a810ea961a098689db09323d5bae949ff4\",\n  \"cleaned_sha256\": \"28f034ab8603ee556ad2ed11a4c20366b24319ee609fa19975a126386a0d427f\",\n  \"rows_raw\": 149043,\n  \"columns\": 14,\n  \"column_names\": [\n    \"Time\",\n    \"Protocol\",\n    \"Flag\",\n    \"Family\",\n    \"Clusters\",\n    \"SeedAddress\",\n    \"ExpAddress\",\n    \"BTC\",\n    \"USD\",\n    \"Netflow_Bytes\",\n    \"IPaddress\",\n    \"Threats\",\n    \"Port\",\n    \"Prediction\"\n  ],\n  \"missing_cells\": 0,\n  \"missing_rate\": 0.0,\n  \"duplicate_rows\": 0,\n  \"duplicate_rate\": 0.0,\n  \"missing_by_column\": {\n    \"Time\": 0,\n    \"Protocol\": 0,\n    \"Flag\": 0,\n    \"Family\": 0,\n    \"Clusters\": 0,\n    \"SeedAddress\": 0,\n    \"ExpAddress\": 0,\n    \"BTC\": 0,\n    \"USD\": 0,\n    \"Netflow_Bytes\": 0,\n    \"IPaddress\": 0,\n    \"Threats\": 0,\n    \"Port\": 0,\n    \"Prediction\": 0\n  },\n  \"usd_statistics\": {\n    \"count\": 149043.0,\n    \"mean\": 14863.441114309293,\n    \"std\": 26849.434658922026,\n    \"min\": 1.0,\n    \"25%\": 512.0,\n    \"50%\": 4321.0,\n    \"75%\": 18454.0,\n    \"max\": 126379.0\n  },\n  \"prediction_counts\": {\n    \"S\": 66380,\n    \"A\": 42561,\n    \"SS\": 40102\n  },\n  \"usd_unique\": 5267,\n  \"invalid_usd_rows\": 0,\n  \"rows_clean_positive_usd\": 149043,\n  \"cleaned_columns\": [\n    \"Time\",\n    \"Protocol\",\n    \"Flag\",\n    \"Family\",\n    \"Clusters\",\n    \"SeedAddress\",\n    \"ExpAddress\",\n    \"BTC\",\n    \"USD\",\n    \"Netflow_Bytes\",\n    \"IPaddress\",\n    \"Threats\",\n    \"Port\",\n    \"Prediction\"\n  ],\n  \"loss_column\": \"USD\",\n  \"note\": \"UGRansome is a derived anomaly-detection dataset including synthetic signatures. USD is a severity proxy, not verified independent insurance claims. Annual frequency is an assumption.\"\n}\n"
+    },
+    {
+      "command": [
+        "-m",
+        "pytest"
+      ],
+      "exit_code": 0,
+      "output": "........................................................................ [ 87%]\n..........                                                               [100%]\n82 passed in 27.72s\n"
+    },
+    {
+      "command": [
+        "main.py",
+        "--data",
+        "data/processed/losses.csv",
+        "--out",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7"
+      ],
+      "exit_code": 0,
+      "output": "                                 expected_cost  ...  residual_risk\nscenario strategy                               ...               \nhigh     control                     325038.93  ...           0.44\n         control_plus_insurance      313642.26  ...           0.40\n         insurance                   672403.97  ...           0.93\n         self_retain                 700410.09  ...           1.00\nlow      control                      57665.58  ...           0.43\n         control_plus_insurance       67952.25  ...           0.37\n         insurance                   108122.86  ...           0.89\n         self_retain                 100573.25  ...           1.00\nmedium   control                     120958.51  ...           0.45\n         control_plus_insurance      125540.78  ...           0.40\n         insurance                   232904.85  ...           0.91\n         self_retain                 235133.92  ...           1.00\n\n[12 rows x 4 columns]\n\nData source: file:losses.csv\nElapsed: 18.80s\n"
+    },
+    {
+      "command": [
+        "scripts/eda.py",
+        "--out",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7"
+      ],
+      "exit_code": 0,
+      "output": "distribution          aic    shape        scale    sigma       mu\n       gamma 2.943225e+06 0.320822 46329.207648      NaN      NaN\n   lognormal 2.998981e+06      NaN          NaN 3.193548 7.480708\n      pareto 3.127831e+06 0.133677     1.000000      NaN      NaN\nD:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\scripts\\eda.py:63: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.\n  ax.boxplot(loss, vert=False)\n"
+    },
+    {
+      "command": [
+        "scripts/run_studies.py",
+        "--out",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7"
+      ],
+      "exit_code": 0,
+      "output": "sensitivity: 189 seed-level results -> D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\raw_results\\sensitivity_runs.csv\nablation: 45 seed-level results -> D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\raw_results\\ablation_runs.csv\noptimization: 81 seed-level results -> D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\raw_results\\optimization_runs.csv\nconvergence: 216 seed-level results -> D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\raw_results\\convergence_runs.csv\n"
+    },
+    {
+      "command": [
+        "scripts/generate_dashboard.py",
+        "--out",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7"
+      ],
+      "exit_code": 0,
+      "output": "Exported 4 framework mappings, 24 metric panels and 3 figures: D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\n"
+    },
+    {
+      "command": [
+        "scripts/generate_report.py",
+        "--out",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7"
+      ],
+      "exit_code": 0,
+      "output": "Demo guide: D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\report\\Huong_dan_demo.docx\nGenerated 25 report sections with explicit page breaks: D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\report\n"
+    },
+    {
+      "command": [
+        "scripts/demo_terminal.py",
+        "--run",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7",
+        "--save",
+        "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\\report\\Ket_qua_terminal.txt"
+      ],
+      "exit_code": 0,
+      "output": "DT144 — DEMO TERMINAL / KẾT QUẢ ĐÃ LƯU\nRun: D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T215928Z_8ebbb2f7\nBộ lọc: gamma / Cao (high); seeds=[42, 123, 2026]\nĐọc dữ liệu trên máy; không mở web, không upload, không sinh số thay thế.\n\nA. TỔNG QUAN VÀ DỮ LIỆU\nCâu hỏi: chọn tự giữ, cyber control hay insurance để cân bằng chi phí và rủi ro?\nNguồn: UGRansome; https://www.kaggle.com/datasets/nkongolo/ugransome-dataset\nRecords: 149043; thuộc tính: 14; ô thiếu: 0; dòng trùng: 0\nRaw SHA-256: 5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7\nInput SHA-256 của run: ed4c9a171c3a7b87caea4dd2351c25a810ea961a098689db09323d5bae949ff4\nLoại đầu vào: file:losses.csv\nUGRansome có synthetic signatures; USD là severity proxy, không phải claims độc lập.\nFrequency, control và policy là assumptions; ngày tải/version/license chưa xác minh thì không suy đoán.\n\nB. MÔ HÌNH VÀ ĐIỀU KIỆN SO SÁNH\nBộ lọc: gamma / Cao (high)\nSeed đã lưu: [42, 123, 2026]; năm mô phỏng/cell: 20000\nLambda cơ sở: 0.9; scenario: {'frequency_multiplier': 1.8, 'severity_multiplier': 1.7}\nN ~ Poisson(lambda); gross = tổng severity của N sự cố trong một năm.\nControl giảm frequency/severity. Payout = q × min(max(gross − deductible, 0), layer limit).\nRetained = gross − payout. Total cost = control cost + effective premium + retained.\nPolicy annual aggregate; hạn mức trước coinsurance q. So sánh dùng common random numbers.\n\nC. SO SÁNH CHIẾN LƯỢC — USD PROXY / NĂM\nE[C]: chi phí bình quân; VaR95: ngưỡng 95%; CVaR95: TB đúng 5% năm xấu nhất.\nCòn lại = mean retained / mean gross ban đầu. CI95 = half-width Student-t qua các seed.\nChiến lược         | E[C]      | ± CI95   | VaR95      | CVaR95     | Còn lại\n-------------------+-----------+----------+------------+------------+--------\nControl            | 33,396.85 | 678.49   | 102,050.22 | 147,934.74 | 44.80% \nControl + Bảo hiểm | 37,238.01 | 216.72   | 48,905.02  | 54,754.03  | 14.70% \nBảo hiểm           | 28,808.97 | 458.64   | 44,687.03  | 76,745.02  | 26.32% \nTự giữ rủi ro      | 41,068.60 | 1,662.39 | 176,870.34 | 254,640.21 | 100.00%\nMean thấp nhất: Bảo hiểm. CVaR95 thấp nhất: Control + Bảo hiểm.\nĐây là thứ hạng mô tả có điều kiện, không phải chứng minh một chiến lược luôn tốt nhất.\nCI chỉ đo nhiễu Monte Carlo khi cố định data/model, không phải toàn bộ bất định thực tế.\n\nTừng seed — để đối chiếu, không chọn chỉ seed đẹp:\nSeed | Chiến lược         | E[C]      | CVaR95    \n-----+--------------------+-----------+-----------\n42   | Control            | 33,650.44 | 149,040.98\n42   | Control + Bảo hiểm | 37,301.75 | 55,155.53 \n42   | Bảo hiểm           | 29,019.15 | 79,671.82 \n42   | Tự giữ rủi ro      | 41,803.37 | 259,331.03\n123  | Control            | 33,432.45 | 147,460.67\n123  | Control + Bảo hiểm | 37,273.70 | 54,787.40 \n123  | Bảo hiểm           | 28,734.81 | 75,016.71 \n123  | Tự giữ rủi ro      | 40,908.39 | 251,681.01\n2026 | Control            | 33,107.67 | 147,302.58\n2026 | Control + Bảo hiểm | 37,138.58 | 54,319.17 \n2026 | Bảo hiểm           | 28,672.95 | 75,546.52 \n2026 | Tự giữ rủi ro      | 40,494.05 | 252,908.60\n\nD. BỐN THÁCH THỨC CỦA PAPER (KHÔNG PHẢI BỐN CHIẾN LƯỢC)\nPaper lịch sử/khái niệm; mô hình Monte Carlo là EXTENSION của đồ án.\n- Phạm vi bảo hiểm (Coverage): Hợp đồng chuyển được bao nhiêu tổn thất, còn lại khoảng trống nào?\n  Code: src/insurance.py: apply_insurance, coverage_summary\n  Metric: deductible, coverage_limit, coinsurance, mean_payout, coverage_ratio/gap, limit_hit_rate\n  Giới hạn: Annual aggregate; limit trước coinsurance. Không mô hình mọi exclusion hợp đồng.\n- Khả năng thanh toán (Solvency): Khoản chi trả lớn gây áp lực như thế nào cho bên bảo hiểm?\n  Code: src/metrics.py: summarize_payout_tail, var, cvar\n  Metric: payout_var95/99, payout_cvar95/99, loss_ratio_proxy\n  Giới hạn: Chỉ proxy áp lực chi trả. Thiếu vốn/dự phòng/reinsurance nên không kết luận insurer đủ khả năng thanh toán.\n- Thu thập dữ liệu (Data Collection): Dữ liệu nào được dùng, chất lượng và mức độ phù hợp ra sao?\n  Code: src/data_quality.py: load_ugransome, quality_report, clean_ugransome; src/loss_models.py: fit_candidate_distributions\n  Metric: records, missing/duplicate/invalid USD, SHA-256, AIC, parameters\n  Giới hạn: UGRansome dẫn xuất có synthetic signatures; USD là severity proxy, không phải claims độc lập; thiếu exposure để estimate frequency.\n- Cơ chế khuyến khích (Incentives): Control và giảm phí giả định thay đổi chi phí và rủi ro giữ lại thế nào?\n  Code: src/control.py: controlled_frequency, apply_severity_control, discounted_premium; src/experiment.py: run_experiment\n  Metric: frequency/severity reduction, control_cost, premium_discount_rate, expected_cost, residual_risk\n  Giới hạn: Hiệu quả control và quan hệ giảm phí là assumption; không nhận diện quan hệ nhân quả từ dữ liệu này.\nChỉ số chi trả theo đúng bộ lọc C (USD proxy/năm):\nChiến lược         | Payout TB | Được bảo hiểm | Khoảng trống | Payout CVaR95\n-------------------+-----------+---------------+--------------+--------------\nControl            | 0.00      | 0.00%         | 100.00%      | 0.00         \nControl + Bảo hiểm | 12,358.84 | 67.18%        | 32.82%       | 109,380.71   \nBảo hiểm           | 30,259.63 | 73.68%        | 26.32%       | 195,895.20   \nTự giữ rủi ro      | 0.00      | 0.00%         | 100.00%      | 0.00         \n\nE. PHÂN TÍCH MỞ RỘNG\nSensitivity / ablation / optimization: baseline lognormal; không tự đổi theo bộ lọc distribution ở phần C.\n\nSensitivity:\nparameter     | multiplier | CVaR95 TB (USD proxy)\n--------------+------------+----------------------\ncontrol_cost  | 0.5        | 5,526,919.74         \ncontrol_cost  | 1.0        | 5,534,419.74         \ncontrol_cost  | 1.5        | 5,541,919.74         \ndeductible    | 0.5        | 5,534,419.74         \ndeductible    | 1.0        | 5,534,419.74         \ndeductible    | 1.5        | 5,534,419.74         \neffectiveness | 0.5        | 9,111,450.90         \neffectiveness | 1.0        | 5,534,419.74         \neffectiveness | 1.5        | 3,148,312.43         \nfrequency     | 0.5        | 2,776,040.52         \nfrequency     | 1.0        | 5,534,419.74         \nfrequency     | 1.5        | 8,527,122.86         \nlimit         | 0.5        | 5,646,919.74         \nlimit         | 1.0        | 5,534,419.74         \nlimit         | 1.5        | 5,421,919.74         \npremium       | 0.5        | 5,526,319.74         \npremium       | 1.0        | 5,534,419.74         \npremium       | 1.5        | 5,542,519.74         \nseverity      | 0.5        | 2,671,307.54         \nseverity      | 1.0        | 5,534,419.74         \nseverity      | 1.5        | 8,398,529.60         \n\nAblation:\nvariant                  | CVaR95 TB (USD proxy)\n-------------------------+----------------------\nfull                     | 5,534,419.74         \nwithout_frequency_effect | 7,403,507.67         \nwithout_insurance        | 5,743,219.74         \nwithout_premium_discount | 5,536,219.74         \nwithout_severity_effect  | 9,353,232.89         \n\nOptimization: E[C] + weight × CVaR95; fixed costs ≤ budget (không phải tổng loss cả năm).\nControl intensity=1.0; coverage multiplier=1.0\nFixed costs=31,200.00; budget=35,000.00; E[C] evaluation=340,416.16 ± 160,782.20\nEvaluation seeds riêng: [10042, 10123, 12026]. Chỉ tối ưu trong grid.\n\nConvergence — bộ lọc C; ưu tiên chiến lược kết hợp:\nChiến lược             | Năm/cell | CVaR95    | ± CI95  \n-----------------------+----------+-----------+---------\ncontrol_plus_insurance | 5000     | 53,777.68 | 1,537.37\ncontrol_plus_insurance | 20000    | 54,754.03 | 1,041.29\ncontrol_plus_insurance | 100000   | 54,523.87 | 167.75  \nKhông gộp các mức n thành runs độc lập; tail Lognormal còn bất ổn.\n\nKẾT LUẬN: chọn chiến lược phụ thuộc scenario, severity model và khả năng chịu rủi ro.\nĐối chiếu CSV: raw_results/experiment_results.csv; metadata.json; samples/; pipeline_log.json.\nĐổi ví dụ: .\\run_demo.bat --run \"results/runs/20261207T215928Z_8ebbb2f7\" --scenario low --distribution gamma --section C\nXem model risk: .\\run_demo.bat --run \"results/runs/20261207T215928Z_8ebbb2f7\" --scenario high --distribution lognormal --section C\n"
+    }
+  ],
+  "raw_sha256": "5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7",
+  "elapsed_seconds": 101.39625920006074
+}

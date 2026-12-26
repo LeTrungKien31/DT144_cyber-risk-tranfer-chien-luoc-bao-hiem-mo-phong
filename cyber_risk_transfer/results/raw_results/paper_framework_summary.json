@@ -1,0 +1,602 @@
+{
+  "high|gamma|control": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.7024500000000001,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.0,
+      "control_cost": 15000.0
+    }
+  },
+  "high|gamma|control_plus_insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7166268336087223,
+      "coverage_gap_ratio": 0.2833731663912777,
+      "limit_hit_rate": 0.10508333333333335,
+      "mean_payout": 69255.85780546117
+    },
+    "solvency": {
+      "payout_var95": 225000.0,
+      "payout_cvar95": 225000.0,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 4.275052950954394
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.10000000000000002,
+      "control_cost": 15000.0
+    }
+  },
+  "high|gamma|insurance": {
+    "coverage": {
+      "coverage_ratio": 0.5465895655285706,
+      "coverage_gap_ratio": 0.45341043447142937,
+      "limit_hit_rate": 0.3211333333333333,
+      "mean_payout": 117416.89357591314
+    },
+    "solvency": {
+      "payout_var95": 225000.0,
+      "payout_cvar95": 225000.0,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 6.523160754217397
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "high|gamma|self_retain": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.8010999999999999,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "high|lognormal|control": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.7024500000000001,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.0,
+      "control_cost": 15000.0
+    }
+  },
+  "high|lognormal|control_plus_insurance": {
+    "coverage": {
+      "coverage_ratio": 0.6610171916363757,
+      "coverage_gap_ratio": 0.3389828083636242,
+      "limit_hit_rate": 0.09366666666666666,
+      "mean_payout": 62207.02974135898
+    },
+    "solvency": {
+      "payout_var95": 225000.0,
+      "payout_cvar95": 225000.0,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 3.8399401074912958
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.10000000000000002,
+      "control_cost": 15000.0
+    }
+  },
+  "high|lognormal|insurance": {
+    "coverage": {
+      "coverage_ratio": 0.5226703870312424,
+      "coverage_gap_ratio": 0.4773296129687576,
+      "limit_hit_rate": 0.2722833333333333,
+      "mean_payout": 109441.29379705644
+    },
+    "solvency": {
+      "payout_var95": 225000.0,
+      "payout_cvar95": 225000.0,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 6.080071877614247
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "high|lognormal|self_retain": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.8010999999999999,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "low|gamma|control": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.33036666666666664,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.0,
+      "control_cost": 15000.0
+    }
+  },
+  "low|gamma|control_plus_insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7112724213885694,
+      "coverage_gap_ratio": 0.28872757861143056,
+      "limit_hit_rate": 0.0008,
+      "mean_payout": 10036.549165634371
+    },
+    "solvency": {
+      "payout_var95": 63908.16684427577,
+      "payout_cvar95": 101904.5985507382,
+      "payout_cvar99": 161146.88521319485,
+      "loss_ratio_proxy": 0.619540071952739
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.10000000000000002,
+      "control_cost": 15000.0
+    }
+  },
+  "low|gamma|insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7609880933888009,
+      "coverage_gap_ratio": 0.23901190661119912,
+      "limit_hit_rate": 0.0131,
+      "mean_payout": 23900.426272295972
+    },
+    "solvency": {
+      "payout_var95": 134527.24747264956,
+      "payout_cvar95": 184240.97219020835,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 1.3278014595719985
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "low|gamma|self_retain": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.4172666666666667,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "low|lognormal|control": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.33036666666666664,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.0,
+      "control_cost": 15000.0
+    }
+  },
+  "low|lognormal|control_plus_insurance": {
+    "coverage": {
+      "coverage_ratio": 0.6730145708680121,
+      "coverage_gap_ratio": 0.32698542913198797,
+      "limit_hit_rate": 0.003366666666666667,
+      "mean_payout": 9211.376985959687
+    },
+    "solvency": {
+      "payout_var95": 56535.86420554137,
+      "payout_cvar95": 107764.47624784386,
+      "payout_cvar99": 191787.4290363671,
+      "loss_ratio_proxy": 0.5686035176518325
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.10000000000000002,
+      "control_cost": 15000.0
+    }
+  },
+  "low|lognormal|insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7025211755470454,
+      "coverage_gap_ratio": 0.29747882445295454,
+      "limit_hit_rate": 0.017433333333333332,
+      "mean_payout": 21415.552991062457
+    },
+    "solvency": {
+      "payout_var95": 126020.31767427402,
+      "payout_cvar95": 185762.14178295885,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 1.1897529439479142
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "low|lognormal|self_retain": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.4172666666666667,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "medium|gamma|control": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.4912666666666667,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.0,
+      "control_cost": 15000.0
+    }
+  },
+  "medium|gamma|control_plus_insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7574660273036596,
+      "coverage_gap_ratio": 0.24253397269634036,
+      "limit_hit_rate": 0.00775,
+      "mean_payout": 23936.011649733875
+    },
+    "solvency": {
+      "payout_var95": 124081.74512687138,
+      "payout_cvar95": 170639.857786816,
+      "payout_cvar99": 223563.1949106507,
+      "loss_ratio_proxy": 1.4775315833169058
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.10000000000000002,
+      "control_cost": 15000.0
+    }
+  },
+  "medium|gamma|insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7367617927775991,
+      "coverage_gap_ratio": 0.2632382072224008,
+      "limit_hit_rate": 0.06438333333333333,
+      "mean_payout": 51524.51823193548
+    },
+    "solvency": {
+      "payout_var95": 225000.0,
+      "payout_cvar95": 225000.0,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 2.8624732351075264
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "medium|gamma|self_retain": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.59465,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "medium|lognormal|control": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.4912666666666667,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.0,
+      "control_cost": 15000.0
+    }
+  },
+  "medium|lognormal|control_plus_insurance": {
+    "coverage": {
+      "coverage_ratio": 0.7037499494551822,
+      "coverage_gap_ratio": 0.29625005054481773,
+      "limit_hit_rate": 0.013383333333333332,
+      "mean_payout": 21382.26874932413
+    },
+    "solvency": {
+      "payout_var95": 116097.71655173997,
+      "payout_cvar95": 175699.627627644,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 1.319893132674329
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.25,
+      "severity_reduction": 0.4000000000000001,
+      "premium_discount_rate": 0.10000000000000002,
+      "control_cost": 15000.0
+    }
+  },
+  "medium|lognormal|insurance": {
+    "coverage": {
+      "coverage_ratio": 0.674568991651379,
+      "coverage_gap_ratio": 0.32543100834862115,
+      "limit_hit_rate": 0.0589,
+      "mean_payout": 45501.31459668255
+    },
+    "solvency": {
+      "payout_var95": 225000.0,
+      "payout_cvar95": 225000.0,
+      "payout_cvar99": 225000.0,
+      "loss_ratio_proxy": 2.527850810926808
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  },
+  "medium|lognormal|self_retain": {
+    "coverage": {
+      "coverage_ratio": 0.0,
+      "coverage_gap_ratio": 1.0,
+      "limit_hit_rate": 0.59465,
+      "mean_payout": 0.0
+    },
+    "solvency": {
+      "payout_var95": 0.0,
+      "payout_cvar95": 0.0,
+      "payout_cvar99": 0.0,
+      "loss_ratio_proxy": NaN
+    },
+    "data_collection": {
+      "records": 0,
+      "missing_rate": NaN,
+      "duplicate_rate": NaN
+    },
+    "incentives": {
+      "frequency_reduction": 0.0,
+      "severity_reduction": 0.0,
+      "premium_discount_rate": 0.0,
+      "control_cost": 0.0
+    }
+  }
+}

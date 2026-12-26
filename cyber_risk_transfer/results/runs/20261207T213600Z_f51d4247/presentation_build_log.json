@@ -1,0 +1,13 @@
+[
+  {
+    "command": [
+      "scripts/build_presentation.py",
+      "--run",
+      "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T213600Z_f51d4247",
+      "--out",
+      "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261207T213600Z_f51d4247\\presentation"
+    ],
+    "exit_code": 0,
+    "output": "{\"output\": \"D:\\\\DA_ATBMHTTT\\\\Cyber_Risk_Transfer\\\\cyber_risk_transfer\\\\results\\\\runs\\\\20261207T213600Z_f51d4247\\\\presentation\", \"slides\": 21, \"run\": \"20261207T213600Z_f51d4247\", \"speaker_seconds\": 755, \"source_hashes_verified\": 9}\n"
+  }
+]

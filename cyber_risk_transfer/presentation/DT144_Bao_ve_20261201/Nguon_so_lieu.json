@@ -1,0 +1,241 @@
+{
+  "run_id": "20261201T045803Z_bebf861e",
+  "run_path": "D:\\DA_ATBMHTTT\\Cyber_Risk_Transfer\\cyber_risk_transfer\\results\\runs\\20261201T045803Z_bebf861e",
+  "slides": 19,
+  "sources_sha256": {
+    "raw_results/metadata.json": "efd8d9bbbdc16b51ae679b320dad133df5d58ddf0243c440c829c8300a90c918",
+    "raw_results/seed_aggregation_ci95.csv": "4b9032fc221ba290bfe06b7c84b5583c89e0357b798e17073d79849e6ade706e",
+    "raw_results/sensitivity_runs.csv": "85bda8b20572222dcff82419ad22fdd3822b57256a393ecb23064a430aec03b7",
+    "raw_results/ablation_runs.csv": "5e7ad04365e7b35cb770bdd1b074635b61969766943e73dc66b4a88c23f99adb",
+    "raw_results/optimization_best.csv": "c686b955ca6c401a2486e94ff27001b5d617bb69e577345400cbd3767e863a23",
+    "pipeline_log.json": "99e133c0cffcbf21d7d7f239b9e3e0ec3b7ded373e2bf2ca2476b385c7c7392f",
+    "report/data_manifest.json": "91d93f992ad32c737c15e700506c9bd5a260f4f2747c993ceb2853d0a2e5cf06"
+  },
+  "evidence": [
+    {
+      "name": "records",
+      "value": 149043,
+      "source": "report/data_manifest.json"
+    },
+    {
+      "name": "main_cells",
+      "value": 72,
+      "source": "experiment_results.csv"
+    },
+    {
+      "name": "simulated_years",
+      "value": 1440000,
+      "source": "experiment_results.csv + metadata.json"
+    },
+    {
+      "name": "gamma_high_cvar_reduction_combined",
+      "value": 0.7849076638252718,
+      "source": "seed_aggregation_ci95.csv"
+    },
+    {
+      "name": "lognormal_to_observed_mean",
+      "value": 19.558739469761782,
+      "source": "candidate_fits + data_manifest.json"
+    },
+    {
+      "name": "ablation_without_severity_cvar_increase",
+      "value": 0.6840429423993615,
+      "source": "ablation_runs.csv"
+    },
+    {
+      "name": "passed_tests",
+      "value": 37,
+      "source": "pipeline_log.json → pytest output"
+    },
+    {
+      "name": "pipeline_seconds",
+      "value": 61.20696239999961,
+      "source": "pipeline_log.json"
+    },
+    {
+      "name": "main_seconds",
+      "value": 18.567167500033975,
+      "source": "metadata.json"
+    }
+  ],
+  "notes": [
+    {
+      "slide": 1,
+      "title": "Trang mở đầu",
+      "seconds": 30,
+      "speech": "Em nghiên cứu một quyết định khá cụ thể: với cùng một rủi ro mạng, tổ chức nên tự chịu tổn thất, đầu tư control hay mua bảo hiểm? Em so sánh bốn chiến lược trong ba kịch bản bằng mô phỏng. Mục tiêu là nhìn đồng thời chi phí bình quân và phần rủi ro tổ chức vẫn phải giữ lại.",
+      "point": "Nêu được bài toán ra quyết định trước khi nói về công cụ.",
+      "source": "metadata.json → config",
+      "warning": ""
+    },
+    {
+      "slide": 2,
+      "title": "Chi phí thấp chưa chắc đã chịu được tổn thất lớn",
+      "seconds": 40,
+      "speech": "Nếu chỉ nhìn chi phí trung bình, tự giữ có thể là lựa chọn rẻ. Nhưng khi tổn thất lớn xuất hiện, tổ chức có thể không chịu được phần đuôi rủi ro đó. Vì vậy em không dùng một metric duy nhất. Em so sánh expected cost với VaR, CVaR và residual risk, sau đó xem lựa chọn có thay đổi giữa các kịch bản hay không.",
+      "point": "Expected cost và khả năng chịu tail risk là hai góc nhìn khác nhau.",
+      "source": "docs/assignment_alignment.md",
+      "warning": ""
+    },
+    {
+      "slide": 3,
+      "title": "Từ khung phân tích của bài báo đến mô hình thực nghiệm",
+      "seconds": 45,
+      "speech": "Bài báo nền không đưa ra một thuật toán Monte Carlo để sao chép. Tác giả phân tích lịch sử các cơ chế chuyển giao rủi ro qua bốn thách thức này. Em tái lập có chọn lọc cách tổ chức vấn đề, rồi chuyển thành các đại lượng có thể tính. Chẳng hạn coverage được thể hiện qua payout và khoảng trống bảo hiểm. Phần solvency chỉ được đo gián tiếp bằng tail payout, chưa phải mô hình vốn đầy đủ của insurer.",
+      "point": "Phân biệt đóng góp từ paper và đóng góp định lượng của đồ án.",
+      "source": "docs/paper_mapping.md",
+      "warning": "Không nói đã tái tạo chính xác kết quả số của paper."
+    },
+    {
+      "slide": 4,
+      "title": "149.043 dòng dữ liệu — chưa phải hồ sơ bồi thường",
+      "seconds": 50,
+      "speech": "File em đang dùng có 149.043 dòng và 14 thuộc tính. Validation không phát hiện ô thiếu hoặc dòng trùng hoàn toàn. Tuy nhiên, cần nói rõ đây là UGRansome, một dataset dẫn xuất có cả nhãn synthetic signature, chiếm khoảng 26,9 phần trăm. Vì vậy em dùng cột USD làm proxy cho mức độ thiệt hại, không xem mỗi dòng là một hồ sơ bồi thường độc lập. Em cũng không suy ra tần suất sự cố một tổ chức từ số dòng của dataset.",
+      "point": "Dữ liệu có nguồn rõ ràng, nhưng phải giải thích giới hạn đại diện.",
+      "source": "report/data_manifest.json; DATASET_NOTICE.md",
+      "warning": "Ngày tải, version và license snapshot còn cần xác minh."
+    },
+    {
+      "slide": 5,
+      "title": "Một năm mô phỏng tạo ra chi phí như thế nào?",
+      "seconds": 55,
+      "speech": "Mỗi năm em sinh số incident theo Poisson, rồi cộng severity của các incident để có annual loss. Control có hai hiệu ứng riêng: giảm tần suất và giảm mức thiệt hại. Sau đó insurance chi trả theo deductible, layer limit và coinsurance. Chi phí của tổ chức là chi phí control, cộng premium, cộng phần loss còn lại. Một điểm dễ nhầm là policy này áp dụng trên tổng loss cả năm, không phải một hợp đồng per-incident.",
+      "point": "Giải thích được retained loss và policy basis.",
+      "source": "metadata.json → insurance_basis; config/scenarios.yaml",
+      "warning": "Control frequency tác động trước khi sinh incident; sơ đồ trình bày các thành phần, không phải biến đổi cùng một mẫu incident một-một."
+    },
+    {
+      "slide": 6,
+      "title": "Ma trận thí nghiệm được giữ cố định trước khi so sánh",
+      "seconds": 40,
+      "speech": "Ma trận chính có 72 cell. Mỗi cell gồm 20.000 năm mô phỏng, tổng cộng 1,44 triệu năm. Ba seed được dùng cho tất cả scenario và strategy. Lognormal là baseline được giữ theo config, còn Gamma là biến thể có AIC tốt hơn. Em lưu samples và metric theo từng cell để có thể kiểm tra lại, thay vì chỉ giữ một con số trung bình cuối cùng.",
+      "point": "72 cell không phải 72 tổ chức thật; đây là kích thước ma trận mô phỏng.",
+      "source": "metadata.json; experiment_results.csv",
+      "warning": ""
+    },
+    {
+      "slide": 7,
+      "title": "Đọc kết quả qua bốn chỉ số",
+      "seconds": 45,
+      "speech": "Expected cost trả lời mỗi năm trung bình tổ chức tốn bao nhiêu. VaR95 là ngưỡng phân vị; CVaR95 nhìn sâu hơn vào trung bình của năm phần trăm trường hợp xấu nhất. Residual risk chỉ tính cyber loss còn giữ lại, không cộng premium hay chi phí control. Các thanh sai số sau đây là Student-t CI giữa ba seed, nên phản ánh noise của Monte Carlo khi đã cố định mô hình, chưa phản ánh toàn bộ bất định dữ liệu.",
+      "point": "Phân biệt VaR với CVaR; phân biệt residual loss với total cost.",
+      "source": "src/metrics.py; seed_aggregation_ci95.csv",
+      "warning": ""
+    },
+    {
+      "slide": 8,
+      "title": "Cùng rủi ro cao, phân phối khác cho chi phí khác",
+      "seconds": 60,
+      "speech": "Ở đây em đặt hai mô hình cạnh nhau và giữ nguyên high scenario. Với Lognormal, expected cost tự giữ khoảng 760,8 nghìn USD proxy, còn kết hợp khoảng 408,8 nghìn. Với Gamma, mức chi phí thấp hơn nhiều; insurance là phương án có mean thấp nhất, khoảng 28,7 nghìn. Hai trục được chuẩn hóa riêng theo từng panel, còn đơn vị đều là nghìn USD. Điều cần rút ra là lựa chọn distribution có thể làm thay đổi cả quy mô thiệt hại và thứ hạng chiến lược.",
+      "point": "Nêu giá trị và đơn vị; chỉ rõ mỗi panel có thang đo riêng.",
+      "source": "seed_aggregation_ci95.csv → high, expected_cost_mean/ci95",
+      "warning": "CI Lognormal rất rộng. Không kết luận một chiến lược vượt trội có ý nghĩa thống kê từ thứ hạng mean."
+    },
+    {
+      "slide": 9,
+      "title": "Giảm rủi ro đuôi đi kèm chi phí bảo vệ cao hơn",
+      "seconds": 55,
+      "speech": "Nếu cố định Gamma và high scenario, CVaR95 của tự giữ khoảng 252,6 nghìn USD proxy. Kết hợp giảm xuống khoảng 54,3 nghìn, tức giảm 78,5 phần trăm. Tuy vậy, expected cost của kết hợp là 37,2 nghìn, cao hơn insurance riêng. Đây là ví dụ cụ thể của trade-off: trả thêm để giảm phần đuôi, chứ không phải một phương án thắng trên mọi metric.",
+      "point": "Nhấn điều kiện Gamma/high và nêu cả lợi ích lẫn chi phí.",
+      "source": "seed_aggregation_ci95.csv → gamma/high",
+      "warning": "Tỷ lệ giảm là mô tả mean mô phỏng, không phải hiệu quả nhân quả đã kiểm định."
+    },
+    {
+      "slide": 10,
+      "title": "Ở rủi ro thấp, tự giữ có thể rẻ hơn chi phí bảo vệ",
+      "seconds": 45,
+      "speech": "Bảng này giữ Gamma và thay scenario. Low và medium có expected cost thấp nhất khi tự giữ; ở high thì insurance thấp nhất. Em không diễn giải điều đó thành khuyến nghị bỏ bảo vệ. Nó cho thấy khi expected loss thấp, fixed cost của control hoặc insurance có thể chiếm ưu thế. Một tổ chức có risk appetite khác vẫn có thể chấp nhận trả nhiều hơn để giảm CVaR.",
+      "point": "Giải thích vì sao self-retain thắng mean ở một số scenario.",
+      "source": "seed_aggregation_ci95.csv → gamma, expected_cost_mean",
+      "warning": "Thứ hạng là theo expected cost, không phải theo CVaR hay mọi tiêu chí."
+    },
+    {
+      "slide": 11,
+      "title": "Chọn phân phối làm thay đổi phương án được chọn",
+      "seconds": 60,
+      "speech": "Mean USD quan sát là khoảng 14,86 nghìn, trong khi mean lý thuyết của Lognormal fit khoảng 290,71 nghìn, chênh 19,6 lần. Đây là lý do em giữ phần chẩn đoán model risk. Gamma có AIC thấp hơn trong tập candidates, nhưng AIC chỉ đánh giá tương đối trên dữ liệu fit. Em chưa có bằng chứng rằng Gamma mô tả đúng phần extreme tail ngoài mẫu. Bảng dưới cho thấy chọn model còn làm đổi chiến lược có mean thấp nhất.",
+      "point": "Đây là phát hiện phân tích lỗi, không phải số liệu cần che đi.",
+      "source": "distribution_diagnostics.csv; metadata.json → candidate_fits",
+      "warning": "Không dùng AIC để tuyên bố Gamma chính xác ngoài thực tế. Pareto fit có shape < 1 nên mean lý thuyết không hữu hạn."
+    },
+    {
+      "slide": 12,
+      "title": "Mức thiệt hại tác động mạnh; tần suất chưa ổn định",
+      "seconds": 50,
+      "speech": "Em thay bảy tham số, mỗi lần chỉ thay một tham số và giữ các phần còn lại. Severity cho ảnh hưởng lớn, đúng với vai trò trực tiếp của mức thiệt hại. Tuy nhiên frequency có một kết quả không đơn điệu: giảm frequency một nửa mà CVaR ước lượng vẫn tăng. Em giữ kết quả này vì baseline Lognormal có tail rộng và chỉ ba seed. Đây là dấu hiệu cần tăng số runs, kiểm tra hội tụ và thiết kế ghép random stream tốt hơn, không phải bằng chứng rằng giảm frequency làm rủi ro thực tế tăng.",
+      "point": "Chỉ ra kết quả bất thường và giải thích đúng phạm vi.",
+      "source": "sensitivity_runs.csv → high, groupby(parameter,multiplier).mean()",
+      "warning": "Không ép đường sensitivity thành đơn điệu hoặc suy quan hệ nhân quả từ Monte Carlo noise."
+    },
+    {
+      "slide": 13,
+      "title": "Bỏ hiệu ứng giảm severity làm CVaR tăng rõ nhất",
+      "seconds": 45,
+      "speech": "Ablation giúp phân biệt thành phần nào tạo ra phần lớn lợi ích trong mô hình. So với full model, bỏ severity effect làm CVaR95 tăng khoảng 68,4 phần trăm; bỏ frequency effect cũng tăng nhưng ít hơn. Khi bỏ một effect, em giữ control cost để đo đóng góp giả định của effect đó. Khi bỏ insurance thì premium cũng được bỏ. Những con số này là can thiệp trong mô hình, chưa phải hiệu quả của một control triển khai thực tế.",
+      "point": "Phân biệt ablation với sensitivity và nói rõ thành phần được giữ cố định.",
+      "source": "ablation_runs.csv → high, mean across seeds",
+      "warning": "Không so mô hình thiếu insurance nhưng vẫn tính premium; implementation đã bỏ cả hai."
+    },
+    {
+      "slide": 14,
+      "title": "Ngân sách 35 nghìn USD: lựa chọn sau tối ưu",
+      "seconds": 60,
+      "speech": "Optimizer không được dùng như hộp đen. Em duyệt một grid intensity và coverage multiplier, chỉ giữ phương án có control cost cộng effective premium không quá 35 nghìn USD proxy. Objective kết hợp expected cost và CVaR với risk weight 0,10. Em chọn phương án trên ba seed của ma trận chính, rồi đánh giá lại trên ba seed khác. Bảng là kết quả đánh giá lại. CI khá rộng, nên đây chỉ là lựa chọn trong grid và theo giả định hiện tại, chưa phải một quyết định tối ưu ổn định cho doanh nghiệp thật.",
+      "point": "Nêu objective, budget, selection/evaluation split và CI.",
+      "source": "optimization_best.csv; metadata.json → optimization",
+      "warning": "Premium scale theo coverage là giả định tuyến tính. Không diễn giải budget thành tổng chi phí tối đa cả năm."
+    },
+    {
+      "slide": 15,
+      "title": "Kết quả có thể chạy lại và truy về từng mẫu mô phỏng",
+      "seconds": 40,
+      "speech": "Run này có 37 tests pass. Thời gian toàn pipeline khoảng 61,21 giây trên máy hiện tại; riêng main experiment khoảng 18,57 giây và đã gồm việc lưu samples. Các kiểm tra không chỉ là chương trình có chạy hay không, mà còn có payout boundary, retained loss, budget và CVaR khi nhiều giá trị bằng không. Em lưu config và samples để truy nguyên được mỗi con số trong slide.",
+      "point": "Đọc runtime như phép đo trên máy hiện tại, không hứa hẹn tốc độ chung.",
+      "source": "pipeline_log.json; metadata.json; tests/",
+      "warning": "Số tests và runtime là số đã lưu của run, không khẳng định vừa chạy lại trong task chỉnh slide."
+    },
+    {
+      "slide": 16,
+      "title": "Các giới hạn ảnh hưởng trực tiếp đến kết luận",
+      "seconds": 40,
+      "speech": "Có năm giới hạn ảnh hưởng trực tiếp đến cách đọc kết quả. Dữ liệu chưa phải claims độc lập; frequency còn giả định; control và policy chưa được hiệu chỉnh thực địa. Poisson cũng bỏ qua tương quan và sự cố hệ thống. Cuối cùng, CI qua seed chưa bao gồm uncertainty của fit và dữ liệu nguồn. Vì vậy phần hợp lý nhất của đồ án hiện tại là một khung thí nghiệm có thể kiểm chứng và so sánh giả định, chưa phải công cụ báo giá bảo hiểm.",
+      "point": "Nói giới hạn cụ thể, gắn với tác động lên kết luận.",
+      "source": "docs/paper_mapping.md; DATASET_NOTICE.md",
+      "warning": ""
+    },
+    {
+      "slide": 17,
+      "title": "Lựa chọn phụ thuộc vào kịch bản và phân phối tổn thất",
+      "seconds": 35,
+      "speech": "Em rút ra ba điểm. Thứ nhất, chiến lược có mean thấp nhất chưa chắc có tail risk thấp nhất. Thứ hai, chọn loss distribution có thể làm thay đổi cả quy mô chi phí lẫn lựa chọn chiến lược. Thứ ba, optimization chỉ có ý nghĩa khi công khai budget, giả định và độ ổn định. Đóng góp của em là khung so sánh có thể chạy lại; bước tiếp theo là kiểm tra hội tụ và uncertainty của fit bằng dữ liệu phù hợp hơn.",
+      "point": "Kết thúc bằng kết luận dựa trên kết quả, không bằng khẩu hiệu.",
+      "source": "Tổng hợp các slide 8–15",
+      "warning": ""
+    },
+    {
+      "slide": 18,
+      "title": "Bảng tra nhanh khi hỏi về số liệu high scenario",
+      "seconds": 0,
+      "speech": "Chỉ mở phụ lục này khi giảng viên hỏi con số cụ thể. Trước khi đọc, em nói rõ model, high scenario, metric và đơn vị. E[Cost], CI, VaR95 và CVaR95 đều tính theo nghìn USD proxy; residual tính theo phần trăm. Cột CI là half-width của Student-t CI95 quanh expected cost. Residual là tỷ lệ mean retained loss so với mean gross loss ban đầu trong cùng model và scenario.",
+      "point": "Dùng để đối chiếu, không đọc toàn bảng trong phần chính.",
+      "source": "seed_aggregation_ci95.csv",
+      "warning": ""
+    },
+    {
+      "slide": 19,
+      "title": "Chạy demo và truy nguyên kết quả",
+      "seconds": 0,
+      "speech": "Nếu có thời gian demo, em mở manifest trước để chỉ nguồn và checksum, sau đó mở dashboard. Em chọn high scenario, đối chiếu hai distribution rồi mở optimization. Em không cần chạy lại toàn bộ pipeline trong buổi nói nếu thời gian hạn chế, vì run đã lưu đủ artifacts. Nếu chạy lại, em giải thích run ID mới và dùng đúng artifacts tương ứng.",
+      "point": "Chuẩn bị sẵn dashboard và folder artifacts trước buổi bảo vệ.",
+      "source": "README.md; results/latest.json",
+      "warning": ""
+    }
+  ],
+  "layout_validation": {
+    "all_elements_within_canvas": true,
+    "canvas": [
+      1600,
+      900
+    ]
+  }
+}
